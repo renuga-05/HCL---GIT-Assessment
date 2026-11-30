@@ -1,0 +1,18 @@
+Start the merge:
+
+git merge feature/footer
+
+List files with conflicts:
+
+git diff --name-only --diff-filter=U
+
+Final content in index.html:
+
+<title>TechSoft Student Portal</title>
+
+Remove all conflict markers and keep only the agreed title.
+
+Complete the merge:
+
+git add index.html
+git merge --continue
